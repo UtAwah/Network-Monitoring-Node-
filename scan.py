@@ -13,11 +13,12 @@ import os
 from scapy.all import sniff, ARP
 
 # Known approved devices on the network
+# Add your own device MAC addresses here
 # Format: 'MAC address': 'device name'
+
 KNOWN_DEVICES = {
-    '86:ab:1a:64:09:64': 'iPhone Hotspot',
-    'a4:cf:99:95:ed:3c': 'My Mac',
-    'b8:27:eb:33:4f:7c': 'Security Pi'
+    'xx:xx:xx:xx:xx:xx': 'Example Device 1',
+    'xx:xx:xx:xx:xx:xx': 'Example Device 2'
 }
 
 # How long to passively listen in seconds
